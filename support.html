@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Switchboard</title>
+<meta name="description" content="Help with installing, pairing, subscriptions and common problems.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://switchboard-agents.github.io/support.html">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="Switchboard, home">
+      <img src="assets/icons/icon-72.webp" width="24" height="24" alt="">
+      <span>Switchboard</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#features">Features</a></li>
+      <li><a href="index.html#install">Install</a></li>
+      <li><a href="support.html">Support</a></li>
+    </ul>
+    <a class="pill pill-sm" href="index.html">Home</a>
+  </nav>
+</header>
+<main id="main" class="doc">
+<div class="wrap narrow">
+<h1>Support</h1>
+<p class="lead">Stuck or have a question? E-mail <a href="mailto:e.tayyab1024@gmail.com">e.tayyab1024@gmail.com</a>. Say which computer and which phone you use, and what you saw.</p>
+
+<h2>Install and pair</h2>
+<p>Do this on each computer you want on your phone.</p>
+<ul class="list">
+<li>With Node 24 or later: <code>npm install -g switchboard-remote</code>.</li>
+<li>macOS or Linux without Node: <code>curl -fsSL https://switchboard-agents.github.io/install.sh | bash</code></li>
+<li>Windows PowerShell without Node: <code>irm https://switchboard-agents.github.io/install.ps1 | iex</code></li>
+<li>Then run <code>sb setup</code>. If the computer does not run the Tailscale app, setup shows a Tailscale sign-in link and a QR code. Sign in with the account your phone uses. Setup then starts the bridge at login and shows a pairing QR code.</li>
+<li>In the app, open Machines, tap Pair a machine and scan the QR code. Run <code>sb pair</code> later to pair again.</li>
+</ul>
+<p>The full steps are on the <a href="index.html#install">install section</a> of the home page.</p>
+
+<h2>Subscription</h2>
+<ul class="list">
+<li><strong>Restore purchases:</strong> on the paywall or in Settings → Subscription. Use it after a reinstall or on a new phone with the same Apple ID.</li>
+<li><strong>Redeem a code:</strong> use Redeem code on the paywall or in Settings → Subscription.</li>
+<li><strong>Cancel:</strong> on iPhone or iPad, open Settings, tap your name, then Subscriptions, and choose Switchboard. Cancel a trial before it ends to avoid being charged. Refunds are handled by Apple.</li>
+<li><strong>Locked:</strong> when the trial or subscription ends, the app locks. Your machines and settings are kept. Subscribe to carry on.</li>
+</ul>
+
+<h2>Common problems</h2>
+<div class="faq-list">
+<details><summary>The phone can’t reach my computer</summary>
+<p>Check that the computer and the phone use the same Tailscale account. The computer appears in your Tailscale admin console under its machine name; if it is missing there, run <code>sb setup</code> again. If the computer runs the Tailscale app, check that it is connected. Make sure the bridge is running: it starts at login after <code>sb setup</code>. Pair again with <code>sb pair</code> if the machine still shows offline.</p></details>
+<details><summary>Windows Firewall blocks the connection</summary>
+<p>This applies only when the computer uses the Tailscale app on Windows. The built-in Tailscale opens no inbound port and needs no firewall step. Windows Firewall can block Node.js on the Tailscale interface. <code>sb setup</code> prints the exact firewall step. Allow node.exe on the Tailscale network, then try again.</p></details>
+<details><summary>I can’t type into a terminal session on Windows</summary>
+<p>On Windows, typing into a terminal session that is already running works in VS Code’s terminal only, through the Switchboard extension. Sessions you start from the phone work everywhere.</p></details>
+<details><summary>Alerts don’t arrive</summary>
+<p>Check that notifications are allowed for Switchboard in iOS Settings, that alerts are switched on for that computer in the app, and that the computer is online. Alerts are paused while the trial or subscription has ended.</p></details>
+<details><summary>I need to delete my data</summary>
+<p>Delete the app to remove everything on your phone. Relay data expires after 90 days without use. For anything sooner, e-mail <a href="mailto:e.tayyab1024@gmail.com">e.tayyab1024@gmail.com</a>. See the <a href="privacy.html">privacy policy</a>.</p></details>
+</div>
+
+<h2>Contact</h2>
+<p><a href="mailto:e.tayyab1024@gmail.com">e.tayyab1024@gmail.com</a></p>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="assets/icons/icon-96.png" width="40" height="40" loading="lazy" decoding="async" alt="Switchboard app icon: a cream patch cord shaped like an S on deep petrol.">
+      <p><strong>Switchboard</strong><br>The remote for your coding agents.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <div><p class="silk">Product</p><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#install">Install</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
+      <div><p class="silk">Legal and help</p><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="support.html">Support</a></li><li><a href="mailto:e.tayyab1024@gmail.com">e.tayyab1024@gmail.com</a></li></ul></div>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <p class="credit">© 2026 Tayyab Tahir</p>
+    <p class="disclaimer">Claude Code, Codex CLI and Antigravity belong to their owners. Not affiliated with Anthropic, OpenAI, Google or Tailscale.</p>
+  </div>
+</footer>
+</body>
+</html>
