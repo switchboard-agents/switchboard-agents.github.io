@@ -54,7 +54,7 @@
   <section class="hero" id="top" aria-labelledby="hero-title">
     <div class="wrap hero-copy">
       <h1 id="hero-title">The remote for your coding agents.</h1>
-      <p class="hero-lede">Your Claude Code, Codex CLI and Antigravity sessions, on your phone.</p>
+      <p class="hero-lede">See which of your Claude Code, Codex CLI and Antigravity sessions need you. Approve, reply or stop them from your iPhone or iPad.</p>
       <div class="cta-row">
         <span class="pill pill-outline soon when-soon">Coming soon to the App Store</span>
         <a class="badge when-live" href="https://apps.apple.com/app/id6843555823"><img src="assets/app-store-badge.svg" width="144" height="48" alt="Download on the App Store"></a>
@@ -86,12 +86,13 @@
     <div class="wrap">
       <header class="chapter-head">
         <h2 id="ch1-title">Approve the exact command.</h2>
+        <p class="lead">When an agent stops to ask, the request waits in your Inbox with everything you need to decide, so you never approve something you cannot see.</p>
       </header>
 
       <article class="panel wide">
         <div class="panel-text">
           <h3>Allow, Deny or Always.</h3>
-          <p>Allow is a deliberate tap.</p>
+          <p>Each request shows the exact command, the agent, the machine and the folder. Allow, Deny, or reply with your own words. Allow is always a deliberate tap.</p>
         </div>
         <div class="panel-visual to-bottom">
           <div class="device device-top" style="--show:600">
@@ -104,7 +105,7 @@
         <article class="panel tall">
           <div class="panel-text">
             <h3>Always shows the rule first.</h3>
-            <p>See the exact rule and where it is saved.</p>
+            <p>Before you confirm Always, Switchboard shows the rule it will add and the settings file it is saved in, so a standing permission is never a surprise.</p>
           </div>
           <div class="panel-visual to-bottom">
             <div class="device device-top" style="--show:470">
@@ -115,7 +116,7 @@
         <article class="panel tall">
           <div class="panel-text">
             <h3>Answer from the lock screen.</h3>
-            <p>Allow, Deny or Reply without opening the app.</p>
+            <p>An alert names the line that needs you. Allow, Deny or Reply from the lock screen, and the app icon counts the requests still waiting.</p>
           </div>
           <div class="panel-visual float">
             <div class="notif" role="img" aria-label="A lock-screen alert from Switchboard: a line needs you, with Allow, Deny and Reply actions.">
@@ -135,12 +136,13 @@
     <div class="wrap">
       <header class="chapter-head">
         <h2 id="ch2-title">See and steer any session.</h2>
+        <p class="lead">Follow a session as it works, check what it touched, and send the next instruction without walking back to your desk.</p>
       </header>
 
       <article class="panel wide rev">
         <div class="panel-text">
           <h3>See what changed.</h3>
-          <p>Uncommitted files and numbered diffs, read-only. Key-like files: contents never sent.</p>
+          <p>Every uncommitted file in the session’s folder, with line-numbered red and green diffs. The view is read-only, and the contents of key-like files are never sent to your phone.</p>
         </div>
         <div class="panel-visual to-bottom phones">
           <div class="device device-top" style="--show:740">
@@ -155,7 +157,7 @@
       <article class="panel wide">
         <div class="panel-text">
           <h3>Read, reply, stop.</h3>
-          <p>Read the transcript, reply, or stop the agent.</p>
+          <p>Follow the transcript as it grows and send the next prompt, with photos or files if it helps. You can also stop a session or start a new one in any folder on any of your computers.</p>
         </div>
         <div class="panel-visual to-bottom">
           <div class="device device-top" style="--show:611">
@@ -171,12 +173,13 @@
     <div class="wrap">
       <header class="chapter-head">
         <h2 id="ch3-title">Every line, at a glance.</h2>
+        <p class="lead">A line is one session. Lines are grouped by computer, so you can tell in a second which ones are busy and which are waiting for you.</p>
       </header>
 
       <article class="panel wide">
         <div class="panel-text">
           <h3>The lamp’s shape is the state.</h3>
-          <p>Amber means a line needs you, and nothing else.</p>
+          <p>Each line has a lamp. Amber means the agent is waiting for you, and nothing else ever turns amber. Running, idle, offline and ended each have their own shape, so the state reads without colour.</p>
         </div>
         <div class="panel-visual legend-wrap">
           <ul class="legend" aria-label="Lamp states">
@@ -192,7 +195,7 @@
       <article class="panel wide rev">
         <div class="panel-text">
           <h3>Know your limits.</h3>
-          <p>5-hour and weekly limits for each agent, with reset times.</p>
+          <p>See your Claude, Codex and Antigravity limits, with the 5-hour and weekly meters, when they reset and when each last reported. Every session also shows its context meter.</p>
         </div>
         <div class="panel-visual to-bottom">
           <div class="device device-top" style="--show:580">
@@ -210,11 +213,12 @@
       <div class="setup" id="install">
         <header class="setup-head">
           <h2 id="install-title">Set up your computer, then pair.</h2>
+          <p class="lead">Three steps. You need an iPhone or iPad on iOS 18 or later, a Mac, Linux or Windows computer, and a free Tailscale account.</p>
         </header>
         <ol class="steps">
-          <li><span class="step-n">01</span><div><h3>Install the bridge</h3></div></li>
-          <li><span class="step-n">02</span><div><h3>Run <code>sb setup</code></h3></div></li>
-          <li><span class="step-n">03</span><div><h3>Scan the QR code in the app</h3></div></li>
+          <li><span class="step-n">01</span><div><h3>Install the bridge</h3><p>The bridge is a small program for macOS, Linux or Windows. Install it with npm (Node.js 24 or later) or with the one-line installer, which adds Node for you.</p></div></li>
+          <li><span class="step-n">02</span><div><h3>Run <code>sb setup</code></h3><p>It starts the bridge at login, shows a Tailscale sign-in link (use the same account as your phone) and prints a pairing QR code.</p></div></li>
+          <li><span class="step-n">03</span><div><h3>Scan the QR code in the app</h3><p>Open Machines, tap Pair a machine, then scan the code or paste the link.</p></div></li>
         </ol>
         <div class="cmd">
           <div class="tabs" data-tabs-slot></div>
@@ -240,8 +244,8 @@
           </div>
           <p class="sr-only" role="status" aria-live="polite" data-copy-status></p>
         </div>
-        <p class="setup-note">Tailscale sign-in link: use your phone’s account. On Windows, typing into a running terminal works in VS Code’s terminal only.</p>
-        <p class="setup-note setup-read">Scripts: <a href="https://switchboard-agents.github.io/install.sh">macOS and Linux</a>, <a href="https://switchboard-agents.github.io/install.ps1">Windows</a>.</p>
+        <p class="setup-note">Sign in to Tailscale with the same account on your phone and your computer; the computer doesn’t need the Tailscale app. On Windows, typing into a terminal session that is already running works in VS Code’s terminal only.</p>
+        <p class="setup-note setup-read">Want to read a script before you run it? <a href="https://switchboard-agents.github.io/install.sh">macOS and Linux</a>, <a href="https://switchboard-agents.github.io/install.ps1">Windows</a>.</p>
       </div>
     </div>
   </section>
@@ -252,6 +256,7 @@
     <div class="wrap">
       <header class="chapter-head more-head">
         <h2 id="more-title">Everything else it does.</h2>
+        <p class="lead">The rest of the app, by topic. Tap a tile to read more.</p>
       </header>
       <div class="filters" role="group" aria-label="Filter features" data-filters>
         <button class="chip" type="button" data-filter="all" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-all"/></svg>All</button>
@@ -288,19 +293,19 @@
       <h2 id="faq-title" class="center-title">Questions</h2>
       <details open>
         <summary>Do I need an account?</summary>
-        <p>No Switchboard account. You sign in only to Tailscale, once on the phone and once on each computer.</p>
+        <p>No Switchboard account. You sign in only to your own free Tailscale account, once on the phone and once during <code>sb setup</code> on each computer.</p>
       </details>
       <details>
-        <summary>What do I need on my computer?</summary>
-        <p>Node 24 or later, or the one-line installer.</p>
+        <summary>What do I need?</summary>
+        <p>An iPhone or iPad on iOS 18 or later, a Mac, Linux or Windows computer that runs your agents, and a free Tailscale account. The bridge needs Node.js 24 or later; the one-line installer adds it.</p>
       </details>
       <details>
         <summary>Do I need the Tailscale app?</summary>
-        <p>No. It is built in.</p>
+        <p>No. Tailscale is built in, so you only sign in.</p>
       </details>
       <details>
-        <summary>Does my code go through a server?</summary>
-        <p>No. Only push alerts pass through a relay, end-to-end encrypted, and it can’t read them. Details: <a href="privacy.html">Privacy</a>.</p>
+        <summary>Does my code leave my computer?</summary>
+        <p>No. Your sessions stay between your phone and your computer. Details: <a href="privacy.html">Privacy</a>.</p>
       </details>
       <details>
         <summary>Can I silence a noisy session?</summary>
@@ -313,7 +318,7 @@
   <section class="sendoff" aria-labelledby="sendoff-title">
     <div class="wrap">
       <h2 id="sendoff-title">Every line, on one phone.</h2>
-      
+      <p>Your sessions stay between your phone and your computer. No account, no ads, no tracking. <a href="privacy.html">Privacy policy</a></p>
       <div class="cta-row">
         <a class="pill when-soon" href="#install">Set up your computer</a>
         <a class="badge when-live" href="https://apps.apple.com/app/id6843555823"><img src="assets/app-store-badge.svg" width="144" height="48" loading="lazy" alt="Download on the App Store"></a>

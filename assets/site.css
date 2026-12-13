@@ -150,6 +150,7 @@ code { font-family: var(--mono); font-size: .92em; }
   font-weight: 700; font-size: clamp(2rem, 1.1rem + 3.2vw, 3.5rem); line-height: 1.02;
   letter-spacing: -.012em; text-wrap: balance;
 }
+.chapter-head .lead, .setup-head .lead { margin-top: 16px; }
 .lead { font-size: clamp(1.0625rem, .98rem + .4vw, 1.375rem); line-height: 1.5; color: var(--body); max-width: 34em; margin-top: 20px; text-wrap: pretty; }
 
 .panel { position: relative; background: var(--porc); border-radius: var(--r-panel); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
@@ -167,7 +168,7 @@ code { font-family: var(--mono); font-size: .92em; }
 .chapter .wrap > .panel + .panel, .chapter .wrap > .panel + .pair, .chapter .wrap > .pair + .panel { margin-top: 20px; }
 @media (min-width: 900px) {
   .panel.wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 480px; }
-  .panel.wide .panel-text { justify-content: space-between; }
+  .panel.wide .panel-text { justify-content: flex-start; padding-top: clamp(32px, 6vw, 72px); }
   .panel.wide .panel-visual.to-bottom { padding-top: 40px; }
   .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 32px; }
   .chapter .wrap > .panel + .panel, .chapter .wrap > .panel + .pair, .chapter .wrap > .pair + .panel { margin-top: 32px; }
@@ -202,7 +203,7 @@ code { font-family: var(--mono); font-size: .92em; }
 @keyframes breathe { 50% { opacity: .55; } }
 
 /* ---------- Night theater: connection + setup ---------- */
-.night { margin-top: var(--chapter-gap); background: var(--night); color: var(--cream); padding-block: clamp(80px, 11vw, 160px); }
+.night { margin-top: var(--chapter-gap); background: var(--night); color: var(--cream); padding-block: clamp(56px, 7vw, 96px); }
 .night :focus-visible { outline-color: var(--cream); }
 .night .lead, .night p { color: var(--night-body); }
 .night-label { color: var(--night-muted); margin-bottom: 16px; }
@@ -219,12 +220,14 @@ code { font-family: var(--mono); font-size: .92em; }
 .facts h3, .steps h3, .duo h3 { font-weight: 600; font-size: 1.125rem; line-height: 1.3; margin-bottom: 6px; }
 .facts p { font-size: .95rem; }
 
-.setup { margin-top: clamp(80px, 10vw, 140px); display: grid; gap: 32px; }
+.setup { display: grid; gap: clamp(24px, 3vw, 32px); }
+.setup-head .lead { font-size: clamp(1rem, .95rem + .25vw, 1.125rem); }
 .setup-head h2 { font-weight: 700; font-size: clamp(1.875rem, 1.2rem + 2.4vw, 2.75rem); line-height: 1.05; letter-spacing: -.012em; text-wrap: balance; }
-.steps { display: grid; gap: 24px; align-content: start; }
+.steps { display: grid; gap: 28px; align-content: start; }
+.steps code { background: rgba(239, 237, 224, .12); padding: 1px 6px; border-radius: 6px; }
 .steps li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; }
 .step-n { font: 500 13px/1.7 var(--mono); color: var(--night-muted); }
-.steps p { font-size: .95rem; }
+.steps p { font-size: .95rem; line-height: 1.5; }
 .cmd { container-type: inline-size; border: 1px solid rgba(239, 237, 224, .22); border-radius: var(--r-card); background: rgba(0, 0, 0, .2); padding: 20px; min-width: 0; align-self: start; }
 .tabs { display: none; }
 .js .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
@@ -247,7 +250,7 @@ code { font-family: var(--mono); font-size: .92em; }
   font: 600 .875rem/1 var(--sans); cursor: pointer; transition: background-color .18s ease;
 }
 .copy:hover { background: rgba(239, 237, 224, .1); }
-.cmd-line { display: block; margin: 14px 0 18px; font: 500 clamp(1rem, 4.7cqi, 1.625rem)/1.3 var(--mono); color: var(--cream);
+.cmd-line { display: block; margin: 14px 0 0; font: 500 clamp(1rem, 4.7cqi, 1.625rem)/1.3 var(--mono); color: var(--cream);
   overflow-wrap: break-word; word-break: normal; }
 .nb { white-space: nowrap; }
 .cmd-does { display: grid; gap: 10px; border-top: 1px solid var(--night-line); padding-top: 16px; }
@@ -343,6 +346,7 @@ code { font-family: var(--mono); font-size: .92em; }
 /* ---------- Send-off ---------- */
 .sendoff { text-align: center; padding-block: var(--chapter-gap); }
 .sendoff p { color: var(--body); font-size: 1.0625rem; margin: 16px auto 24px; max-width: 40ch; }
+.sendoff p a { text-underline-offset: 3px; }
 
 .coming { margin: clamp(36px, 5vw, 56px) auto 0; padding-top: 22px; border-top: 1px solid var(--hair); max-width: 46ch; }
 .sendoff .coming .silk { color: var(--muted); font-size: 11px; margin: 0; max-width: none; }
