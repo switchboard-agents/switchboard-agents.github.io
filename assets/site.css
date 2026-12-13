@@ -286,7 +286,7 @@ code { font-family: var(--mono); font-size: .92em; }
   box-shadow: inset 0 0 0 1.5px var(--hair), inset 0 0 0 1.5px rgba(0, 0, 0, .18); font: 600 .9375rem/1 var(--sans); cursor: pointer; }
 .chip:hover { background: rgba(0, 0, 0, .05); }
 .chip[aria-pressed="true"] { background: var(--ink); color: #fff; box-shadow: none; }
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: 12px; align-items: start; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 12px; align-items: start; }
 .tile { min-width: 0; background: var(--porc); border-radius: var(--r-card); }
 .tile[hidden] { display: none; }
 .tile[open] { background: #fff; box-shadow: var(--lift); }
@@ -303,13 +303,13 @@ code { font-family: var(--mono); font-size: .92em; }
 }
 @keyframes tile-in { from { opacity: 0; transform: translateY(-4px); } }
 .ic { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-.tile .ic { grid-row: 1 / 3; color: var(--ink-soft); align-self: center; }
+.tile .ic { color: var(--ink-soft); align-self: center; }
 .tile .ic-need { color: var(--amber); }
 .chip { display: inline-flex; align-items: center; gap: 8px; }
 .chip .ic { width: 18px; height: 18px; }
 .tile .silk { color: var(--muted); }
 .t-title { font-weight: 600; font-size: 1.0625rem; line-height: 1.25; color: var(--ink); overflow-wrap: anywhere; }
-.tile p { padding: 0 20px 20px; color: var(--body); font-size: .95rem; line-height: 1.45; overflow-wrap: anywhere; text-wrap: pretty; }
+.tile p { padding: 0 20px 20px; color: var(--body); font-size: .95rem; line-height: 1.5; overflow-wrap: anywhere; text-wrap: pretty; }
 .tile[data-cat="alerts"] .silk { color: var(--ink-soft); }
 @media (min-width: 900px) {
   .panel.wide.rev .panel-visual { order: -1; }
