@@ -39,8 +39,8 @@
     </a>
     <ul class="nav-links">
       <li><a href="#features">Features</a></li>
-      
       <li><a href="#install">Install</a></li>
+      <li><a href="#more">More</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
     <a class="pill pill-sm when-soon" href="#install">Install guide</a>
@@ -54,7 +54,7 @@
   <section class="hero" id="top" aria-labelledby="hero-title">
     <div class="wrap hero-copy">
       <h1 id="hero-title">The remote for your coding agents.</h1>
-      <p class="hero-lede">Switchboard puts your Claude Code, Codex CLI and Antigravity sessions from your Mac, Linux and Windows computers on your phone, and tells you which ones need you.</p>
+      <p class="hero-lede">Your Claude Code, Codex CLI and Antigravity sessions, on your phone.</p>
       <div class="cta-row">
         <span class="pill pill-outline soon when-soon">Coming soon to the App Store</span>
         <a class="badge when-live" href="https://apps.apple.com/app/id6843555823"><img src="assets/app-store-badge.svg" width="144" height="48" alt="Download on the App Store"></a>
@@ -86,13 +86,12 @@
     <div class="wrap">
       <header class="chapter-head">
         <h2 id="ch1-title">Approve the exact command.</h2>
-        <p class="lead">Approval requests and agent questions land in the Inbox with the command, the agent, the machine and the folder. You decide with the whole picture in front of you.</p>
       </header>
 
       <article class="panel wide">
         <div class="panel-text">
           <h3>Allow, Deny or Always.</h3>
-          <p>Allow is a deliberate full-width tap, never a swipe, and Deny sits right under it. Commands wrap in full instead of being cut to fit.</p>
+          <p>Allow is a deliberate tap.</p>
         </div>
         <div class="panel-visual to-bottom">
           <div class="device device-top" style="--show:600">
@@ -105,7 +104,7 @@
         <article class="panel tall">
           <div class="panel-text">
             <h3>Always shows the rule first.</h3>
-            <p>Before anything is saved you see the exact rule, such as Bash(npm test:*), and where it will be saved, down to the machine and folder.</p>
+            <p>See the exact rule and where it is saved.</p>
           </div>
           <div class="panel-visual to-bottom">
             <div class="device device-top" style="--show:470">
@@ -116,13 +115,13 @@
         <article class="panel tall">
           <div class="panel-text">
             <h3>Answer from the lock screen.</h3>
-            <p>Allow, Deny or Reply from the notification, without opening the app. Alerts are end-to-end encrypted and pass through a relay that can’t read them.</p>
+            <p>Allow, Deny or Reply without opening the app.</p>
           </div>
           <div class="panel-visual float">
             <div class="notif" role="img" aria-label="A lock-screen alert from Switchboard: a line needs you, with Allow, Deny and Reply actions.">
               <p class="silk notif-app">Switchboard · now</p>
               <p class="notif-title">A line needs you</p>
-              <p class="notif-body">An agent on your Mac is waiting for an approval.</p>
+              
               <p class="notif-actions silk"><span>Allow</span><span>Deny</span><span>Reply</span></p>
             </div>
           </div>
@@ -136,13 +135,12 @@
     <div class="wrap">
       <header class="chapter-head">
         <h2 id="ch2-title">See and steer any session.</h2>
-        <p class="lead">See what an agent changed, read what it is doing, and send it the next prompt, from wherever you are.</p>
       </header>
 
       <article class="panel wide rev">
         <div class="panel-text">
           <h3>See what changed.</h3>
-          <p>Every uncommitted file in the session’s project, with its lines added and removed. Open one for a numbered diff: removals in red, additions in green. It is read-only. The Changes view lists files that look like keys or credentials but never sends their contents.</p>
+          <p>Uncommitted files and numbered diffs, read-only. Key-like files: contents never sent.</p>
         </div>
         <div class="panel-visual to-bottom phones">
           <div class="device device-top" style="--show:740">
@@ -157,7 +155,7 @@
       <article class="panel wide">
         <div class="panel-text">
           <h3>Read, reply, stop.</h3>
-          <p>Open a session to read its live transcript, send a follow-up prompt, follow Claude’s sub-agents, or stop the agent.</p>
+          <p>Read the transcript, reply, or stop the agent.</p>
         </div>
         <div class="panel-visual to-bottom">
           <div class="device device-top" style="--show:611">
@@ -173,21 +171,20 @@
     <div class="wrap">
       <header class="chapter-head">
         <h2 id="ch3-title">Every line, at a glance.</h2>
-        <p class="lead">Every session on every paired computer, active and inactive, grouped by machine. Each card shows the mode, the model with its effort, and the machine. Each one has a lamp.</p>
       </header>
 
       <article class="panel wide">
         <div class="panel-text">
           <h3>The lamp’s shape is the state.</h3>
-          <p>Amber means a line needs you, and amber is used for nothing else. The other states change shape, so you can read them without relying on colour.</p>
+          <p>Amber means a line needs you, and nothing else.</p>
         </div>
         <div class="panel-visual legend-wrap">
           <ul class="legend" aria-label="Lamp states">
-            <li><span class="lamp needs breathe" aria-hidden="true"></span><span class="silk">Needs you</span><span class="desc">an approval or question is waiting</span></li>
-            <li><span class="lamp run" aria-hidden="true"></span><span class="silk">Running</span><span class="desc">the agent is working</span></li>
-            <li><span class="lamp idle" aria-hidden="true"></span><span class="silk">Idle</span><span class="desc">the session is open, nothing is running</span></li>
-            <li><span class="lamp off" aria-hidden="true"></span><span class="silk">Offline</span><span class="desc">the machine can’t be reached</span></li>
-            <li><span class="lamp ended" aria-hidden="true"></span><span class="silk">Ended</span><span class="desc">no lamp: the session has finished</span></li>
+            <li><span class="lamp needs breathe" aria-hidden="true"></span><span class="silk">Needs you</span></li>
+            <li><span class="lamp run" aria-hidden="true"></span><span class="silk">Running</span></li>
+            <li><span class="lamp idle" aria-hidden="true"></span><span class="silk">Idle</span></li>
+            <li><span class="lamp off" aria-hidden="true"></span><span class="silk">Offline</span></li>
+            <li><span class="lamp ended" aria-hidden="true"></span><span class="silk">Ended</span></li>
           </ul>
         </div>
       </article>
@@ -195,7 +192,7 @@
       <article class="panel wide rev">
         <div class="panel-text">
           <h3>Know your limits.</h3>
-          <p>Context-window fill for each session, plus each agent’s 5-hour and weekly limits with reset times and how old every number is.</p>
+          <p>5-hour and weekly limits for each agent, with reset times.</p>
         </div>
         <div class="panel-visual to-bottom">
           <div class="device device-top" style="--show:580">
@@ -204,39 +201,6 @@
         </div>
       </article>
 
-      <header class="chapter-head more-head">
-        <h2 id="more-title">Everything else it does.</h2>
-      </header>
-      <section class="more" aria-labelledby="more-title">
-        <section aria-labelledby="g-answer"><h3 class="silk" id="g-answer">Approve and answer</h3><ul>
-          <li><strong>Agent questions.</strong> Pick an option or type your own answer.</li>
-          <li><strong>Inbox.</strong> Everything waiting for you, in one place.</li>
-        </ul></section>
-        <section aria-labelledby="g-talk"><h3 class="silk" id="g-talk">Talk to a session</h3><ul>
-          <li><strong>Photos and files.</strong> Send a prompt with photos or files from your phone; they land on the computer.</li>
-          <li><strong>Sub-agents.</strong> See what each of Claude’s sub-agents is doing.</li>
-          <li><strong>Stop, close, resume.</strong> And remove finished sessions.</li>
-          <li><strong>Start a session.</strong> Pick a folder and an agent: Claude Code, Codex CLI or Antigravity.</li>
-        </ul></section>
-        <section aria-labelledby="g-changes"><h3 class="silk" id="g-changes">See what changed</h3><ul>
-          <li><strong>Line numbers.</strong> Edit diffs show them.</li>
-          <li><strong>Git at a glance.</strong> Session details show the branch, its state and the pull request.</li>
-          <li><strong>Things a session made.</strong> Open its pages, images and PDFs on the phone.</li>
-        </ul></section>
-        <section aria-labelledby="g-control"><h3 class="silk" id="g-control">Control the session</h3><ul>
-          <li><strong>Mode, model and effort.</strong> Change each from the phone, with a confirmation. Claude’s mode switch is guarded, so it can’t land in bypass by accident.</li>
-        </ul></section>
-        <section aria-labelledby="g-glance"><h3 class="silk" id="g-glance">At a glance</h3><ul>
-          <li><strong>Machines.</strong> Each shows its operating system, and you can rename it from the phone.</li>
-        </ul></section>
-        <section aria-labelledby="g-glance2"><h3 class="silk" id="g-glance2">Home Screen and Lock Screen</h3><ul>
-          <li><strong>Widget.</strong> A Home Screen widget, small or medium, shows how many sessions need you and how many are running. Tap it to open the app.</li>
-          <li><strong>Live Activity.</strong> The same counts on the Lock Screen and in the Dynamic Island while sessions are waiting or running. Counts only: never a command or a line of text.</li>
-        </ul></section>
-        <section aria-labelledby="g-terminal"><h3 class="silk" id="g-terminal">Works with your terminal</h3><ul>
-          <li><strong>Sessions you start there.</strong> They show up too, and the phone can type into them while the terminal looks and works as before. In VS Code’s terminal, on every platform, that works through a small extension that leaves the terminal unchanged. macOS and Linux terminals work too.</li>
-        </ul></section>
-      </section>
     </div>
   </section>
 
@@ -246,12 +210,11 @@
       <div class="setup" id="install">
         <header class="setup-head">
           <h2 id="install-title">Set up your computer, then pair.</h2>
-          <p class="lead">Do this on each Mac, Linux or Windows computer you want on your phone. It ends with a pairing QR code.</p>
         </header>
         <ol class="steps">
-          <li><span class="step-n">01</span><div><h3>Install the bridge</h3><p>With Node 24 or later, use npm. Without Node, the one-liner for your system installs it privately first.</p></div></li>
-          <li><span class="step-n">02</span><div><h3>Run <code>sb setup</code></h3><p>It sets up alerts, approvals and Claude limits, starts the bridge at login, and shows a pairing QR code. If the computer has no Tailscale app, it first shows a sign-in link: use the account your phone uses.</p></div></li>
-          <li><span class="step-n">03</span><div><h3>Pair it in the app</h3><p>In Switchboard, open Machines, tap Pair a machine and scan the QR code. Run <code>sb pair</code> later to pair again.</p></div></li>
+          <li><span class="step-n">01</span><div><h3>Install the bridge</h3></div></li>
+          <li><span class="step-n">02</span><div><h3>Run <code>sb setup</code></h3></div></li>
+          <li><span class="step-n">03</span><div><h3>Scan the QR code in the app</h3></div></li>
         </ol>
         <div class="cmd">
           <div class="tabs" data-tabs-slot></div>
@@ -261,12 +224,12 @@
             <code class="cmd-line">npm install -g <span class="nb">switchboard-remote</span></code>
           </div>
           <div class="cmd-panel" data-tab="unix" data-tab-label="macOS · Linux" data-tab-icons="macos linux">
-            <div class="cmd-bar"><span class="silk">macOS or Linux, without Node</span>
+            <div class="cmd-bar"><span class="silk">macOS or Linux</span>
               <button class="copy" type="button" data-copy="curl -fsSL https://switchboard-agents.github.io/install.sh | bash" aria-label="Copy macOS and Linux command">Copy</button></div>
             <code class="cmd-line long">curl <span class="nb">-fsSL</span> https://<span class="nb">switchboard-agents.github.io</span>/<wbr>install.sh <span class="nb">| bash</span></code>
           </div>
           <div class="cmd-panel" data-tab="win" data-tab-label="Windows" data-tab-icons="windows">
-            <div class="cmd-bar"><span class="silk">Windows PowerShell, without Node</span>
+            <div class="cmd-bar"><span class="silk">Windows PowerShell</span>
               <button class="copy" type="button" data-copy="irm https://switchboard-agents.github.io/install.ps1 | iex" aria-label="Copy Windows command">Copy</button></div>
             <code class="cmd-line long">irm https://<span class="nb">switchboard-agents.github.io</span>/<wbr>install.ps1 <span class="nb">| iex</span></code>
           </div>
@@ -274,16 +237,47 @@
             <div class="cmd-bar"><span class="silk">Then, on the same computer</span>
               <button class="copy" type="button" data-copy="sb setup" aria-label="Copy sb setup command">Copy</button></div>
             <code class="cmd-line">sb setup</code>
-            <dl class="cmd-does">
-              <div><dt class="silk">Sets up</dt><dd>alerts · approvals · Claude limits</dd></div>
-              <div><dt class="silk">Starts</dt><dd>the bridge at login</dd></div>
-              <div><dt class="silk">Shows</dt><dd>a pairing QR code</dd></div>
-            </dl>
           </div>
           <p class="sr-only" role="status" aria-live="polite" data-copy-status></p>
         </div>
-        <p class="setup-note">On Windows, sessions you start from the phone work everywhere. Typing into a terminal session that is already running works in VS Code’s terminal only.</p>
-        <p class="setup-note setup-read">Prefer to read it first? Open the <a href="https://switchboard-agents.github.io/install.sh">macOS and Linux script</a> or the <a href="https://switchboard-agents.github.io/install.ps1">Windows script</a>.</p>
+        <p class="setup-note">Tailscale sign-in link: use your phone’s account. On Windows, typing into a running terminal works in VS Code’s terminal only.</p>
+        <p class="setup-note setup-read">Scripts: <a href="https://switchboard-agents.github.io/install.sh">macOS and Linux</a>, <a href="https://switchboard-agents.github.io/install.ps1">Windows</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Everything else ===== -->
+  <section class="more" id="more" aria-labelledby="more-title">
+    <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><symbol id="i-all" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol><symbol id="i-approvals" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.5 2.5 4.5-5"/></symbol><symbol id="i-sessions" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol><symbol id="i-changes" viewBox="0 0 24 24"><path d="M5 8h6M8 5v6M13 17h6"/><path d="M5 17h2"/></symbol><symbol id="i-alerts" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/></symbol><symbol id="i-glance" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-question" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol><symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13 6 5h12l3 8v6H3z"/><path d="M3 13h5l1 2h6l1-2h5"/></symbol><symbol id="i-start" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9v6l5-3z"/></symbol><symbol id="i-clip" viewBox="0 0 24 24"><path d="m19 11-7.5 7.5a4.5 4.5 0 0 1-6.4-6.4L13 4.2a3 3 0 0 1 4.2 4.2l-8 8a1.5 1.5 0 0 1-2.1-2.1L14 7.3"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h8M18 7h2M4 17h2M12 17h8"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></symbol><symbol id="i-subagents" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="18" r="2.5"/><path d="M12 7.5v4M12 11.5H6.5v4M12 11.5h5.5v4"/></symbol><symbol id="i-stop" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><rect x="9" y="9" width="6" height="6" rx="1"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 10 3 2.5L7 15M13 15h4"/></symbol><symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="9" r="2.2"/><path d="M6 7.2v9.6M18 11.2c0 4-5 4.5-11 6.6"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol><symbol id="i-toggle" viewBox="0 0 24 24"><rect x="2" y="7.5" width="20" height="9" rx="4.5"/><circle cx="16.5" cy="12" r="2"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><path d="M5 6h14v9H5zM3 19h18"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></symbol><symbol id="i-island" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="6" rx="3"/><path d="M8 16h8M10 20h4"/></symbol></svg>
+    <div class="wrap">
+      <header class="chapter-head more-head">
+        <h2 id="more-title">Everything else it does.</h2>
+      </header>
+      <div class="filters" role="group" aria-label="Filter features" data-filters>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-all"/></svg>All</button>
+          <button class="chip" type="button" data-filter="approvals" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-approvals"/></svg>Approvals</button>
+          <button class="chip" type="button" data-filter="sessions" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-sessions"/></svg>Sessions</button>
+          <button class="chip" type="button" data-filter="changes" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-changes"/></svg>Changes</button>
+          <button class="chip" type="button" data-filter="alerts" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-alerts"/></svg>Alerts</button>
+          <button class="chip" type="button" data-filter="glance" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-glance"/></svg>At a glance</button>
+      </div>
+      <p class="sr-only" role="status" aria-live="polite" data-more-status></p>
+      <div class="tiles">
+        <details class="tile" data-cat="approvals"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-question"/></svg><span class="t-title">Agent questions</span></summary><p>Pick an option or type one.</p></details>
+        <details class="tile" data-cat="approvals"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-inbox"/></svg><span class="t-title">Inbox</span></summary><p>Everything waiting for you.</p></details>
+        <details class="tile" data-cat="sessions"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-start"/></svg><span class="t-title">Start a session</span></summary><p>Pick a folder and an agent.</p></details>
+        <details class="tile" data-cat="sessions"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-clip"/></svg><span class="t-title">Photos and files</span></summary><p>They land on the computer.</p></details>
+        <details class="tile" data-cat="sessions"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-sliders"/></svg><span class="t-title">Mode, model and effort</span></summary><p>Change each from the phone. Claude can’t land in bypass by accident.</p></details>
+        <details class="tile" data-cat="sessions"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-subagents"/></svg><span class="t-title">Sub-agents</span></summary><p>See what Claude’s sub-agents are doing.</p></details>
+        <details class="tile" data-cat="sessions"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-stop"/></svg><span class="t-title">Stop, close, resume</span></summary><p>Remove finished sessions too.</p></details>
+        <details class="tile" data-cat="sessions"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-terminal"/></svg><span class="t-title">Your terminal</span></summary><p>Typing into a running terminal session works in VS Code on every platform, and on macOS and Linux.</p></details>
+        <details class="tile" data-cat="changes"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-branch"/></svg><span class="t-title">Diffs and git</span></summary><p>Numbered lines on every edit diff, plus branch, state and pull request.</p></details>
+        <details class="tile" data-cat="changes"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span class="t-title">Things a session made</span></summary><p>Open its pages, images and PDFs.</p></details>
+        <details class="tile" data-cat="alerts"><summary><svg class="ic ic-need" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-alerts"/></svg><span class="t-title">Alerts that need you</span></summary><p>Allow, Deny or Reply from the notification.</p></details>
+        <details class="tile" data-cat="alerts"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><span class="t-title">Do Not Disturb</span></summary><p>Quiet one session or a whole computer for an hour, eight hours, or until you turn it off. Its alerts still arrive, silently.</p></details>
+        <details class="tile" data-cat="alerts"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-toggle"/></svg><span class="t-title">Alerts per computer</span></summary><p>On or off in Settings › Notifications.</p></details>
+        <details class="tile" data-cat="glance"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-laptop"/></svg><span class="t-title">Machines</span></summary><p>See each one’s system and rename it.</p></details>
+        <details class="tile" data-cat="glance"><summary><svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span class="t-title">Widget and Live Activity</span></summary><p>How many sessions need you and how many run, on the Home Screen and Lock Screen. Never a command or text.</p></details>
       </div>
     </div>
   </section>
@@ -294,28 +288,23 @@
       <h2 id="faq-title" class="center-title">Questions</h2>
       <details open>
         <summary>Do I need an account?</summary>
-        <p>No. There is nothing to sign up for and no sign-in. Your computers pair with your phone by scanning a QR code.</p>
+        <p>No Switchboard account. You sign in only to Tailscale, once on the phone and once on each computer.</p>
       </details>
       <details>
-        <summary>Which agents does it work with?</summary>
-        <p>Claude Code, OpenAI Codex CLI and Google Antigravity. Plain terminal sessions show up too.</p>
+        <summary>What do I need on my computer?</summary>
+        <p>Node 24 or later, or the one-line installer.</p>
       </details>
       <details>
-        <summary>Which computers does it work with?</summary>
-        <ul class="os-row os-row-faq" aria-label="Supported computers"><li class="os"><span class="os-ico os-macos" aria-hidden="true"></span>macOS</li><li class="os"><span class="os-ico os-linux" aria-hidden="true"></span>Linux</li><li class="os"><span class="os-ico os-windows" aria-hidden="true"></span>Windows</li></ul>
-        <p>On Windows, sessions you start from the phone work everywhere, and typing into a terminal session that is already running works in VS Code’s terminal only.</p>
+        <summary>Do I need the Tailscale app?</summary>
+        <p>No. It is built in.</p>
       </details>
       <details>
         <summary>Does my code go through a server?</summary>
-        <p>No. The app talks to the bridge on your own computer over your tailnet. Only push alerts pass through Switchboard’s relay. They are end-to-end encrypted, and the relay can’t read them.</p>
+        <p>No. Only push alerts pass through a relay, end-to-end encrypted, and it can’t read them. Details: <a href="privacy.html">Privacy</a>.</p>
       </details>
       <details>
-        <summary>Do I need the Tailscale app on my phone?</summary>
-        <p>No. Tailscale is built into Switchboard, and after a one-time sign-in the phone joins your tailnet itself. Your computers need no Tailscale app either: the bridge has it built in. <code>sb setup</code> asks you to sign in to Tailscale once, with the same account as your phone. If a computer already runs the Tailscale app, the bridge uses it.</p>
-      </details>
-      <details>
-        <summary>What data exists?</summary>
-        <p>Your paired machines and their tokens stay on your phone. The relay keeps push tokens, hashed access tokens, how many sessions are waiting and running on each computer (counts only, no commands or text), and encrypted alerts it can’t read, and deletes them after 90 days without use. Payments, if any, are handled by Apple; we never see payment details. There is no analytics, no ads and no tracking. The <a href="privacy.html">privacy policy</a> has the detail.</p>
+        <summary>Can I silence a noisy session?</summary>
+        <p>Yes. Do Not Disturb quiets one session or a whole computer for an hour, eight hours, or until you turn it off. Alerts still arrive silently.</p>
       </details>
     </div>
   </section>
@@ -324,7 +313,7 @@
   <section class="sendoff" aria-labelledby="sendoff-title">
     <div class="wrap">
       <h2 id="sendoff-title">Every line, on one phone.</h2>
-      <p>Set up your computer, pair it, and answer from wherever you are.</p>
+      
       <div class="cta-row">
         <a class="pill when-soon" href="#install">Set up your computer</a>
         <a class="badge when-live" href="https://apps.apple.com/app/id6843555823"><img src="assets/app-store-badge.svg" width="144" height="48" loading="lazy" alt="Download on the App Store"></a>
@@ -344,10 +333,9 @@
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <img src="assets/icons/icon-96.png" width="40" height="40" loading="lazy" decoding="async" alt="Switchboard app icon: a cream patch cord shaped like an S on deep petrol.">
-      <p><strong>Switchboard</strong><br>The remote for your coding agents.</p>
+      <p><strong>Switchboard</strong></p>
     </div>
     <nav class="footer-links" aria-label="Footer">
-      <div><p class="silk">Product</p><ul><li><a href="#features">Features</a></li><li><a href="#install">Install</a></li><li><a href="#faq">FAQ</a></li></ul></div>
       <div><p class="silk">Legal and help</p><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="support.html">Support</a></li><li><a href="mailto:e.tayyab1024@gmail.com">e.tayyab1024@gmail.com</a></li></ul></div>
     </nav>
   </div>

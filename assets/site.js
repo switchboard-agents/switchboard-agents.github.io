@@ -92,3 +92,25 @@
 
   select(0, false);
 })();
+
+// "Everything else" filters. Without JS the buttons stay hidden and every tile shows.
+(() => {
+  const bar = document.querySelector('[data-filters]');
+  const tiles = [...document.querySelectorAll('.tile')];
+  const status = document.querySelector('[data-more-status]');
+  if (!bar || tiles.length === 0) return;
+  document.documentElement.classList.add('js');
+
+  bar.addEventListener('click', (event) => {
+    const chip = event.target.closest('[data-filter]');
+    if (!chip) return;
+    const key = chip.dataset.filter;
+    bar.querySelectorAll('[data-filter]').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+    let shown = 0;
+    tiles.forEach((tile) => {
+      tile.hidden = key !== 'all' && tile.dataset.cat !== key;
+      if (!tile.hidden) shown += 1;
+    });
+    if (status) status.textContent = `Showing ${shown} of ${tiles.length} features.`;
+  });
+})();
